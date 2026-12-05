@@ -20,3 +20,7 @@ An interactive module on electromagnetic radiation for chemistry students.
 - `references.html`: the 68 sources behind the data, the uses and the practice questions, grouped by page
 
 To change the site, edit these files and push to `main`; GitHub Pages republishes automatically.
+
+## License
+
+These resources are shared under the following Creative Commons License: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
